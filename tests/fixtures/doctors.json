@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "result": {
+    "doctors": [
+      {
+        "id": 55745,
+        "specialities": [
+          "obstetrics_and_gynecology"
+        ],
+        "has_in_person_schedule": true,
+        "has_tele_visit_schedule": false,
+        "has_text_visit_schedule": false,
+        "first_available_schedule_start": "2026-12-15 15:30:00",
+        "firstname": "پزشک",
+        "lastname": "نمونه",
+        "city": {
+          "title": "آستانه اشرفیه"
+        },
+        "statistic": {
+          "total_reviews": 28,
+          "rates_average": 4.36
+        }
+      },
+      {
+        "id": 55728,
+        "specialities": [
+          "obstetrics_and_gynecology"
+        ],
+        "has_in_person_schedule": true,
+        "has_tele_visit_schedule": false,
+        "has_text_visit_schedule": false,
+        "first_available_schedule_start": "2026-12-14 15:00:00",
+        "firstname": "پزشک",
+        "lastname": "نمونه",
+        "city": {
+          "title": "آستانه اشرفیه"
+        },
+        "statistic": {
+          "total_reviews": 9,
+          "rates_average": 3.98
+        }
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "total": 98,
+      "last_page": 3
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "result": [
+    {
+      "title": "اطفال",
+      "slug": "pediatrics",
+      "type": "specialities"
+    },
+    {
+      "title": "قلب و عروق",
+      "slug": "cardiology",
+      "type": "specialities"
+    },
+    {
+      "type": "services",
+      "slug": "service",
+      "title": "خدمت"
+    }
+  ]
+}

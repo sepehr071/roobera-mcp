@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "result": {
+    "clinics": [
+      {
+        "id": 1321,
+        "specialities": [
+          "immunology"
+        ],
+        "has_in_person_schedule": true,
+        "title": "کلینیک نمونه",
+        "address": "خیابان نمونه",
+        "city": {
+          "title": "تهران"
+        }
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "total": 4,
+      "last_page": 1
+    }
+  }
+}
